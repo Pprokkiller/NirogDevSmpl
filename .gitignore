@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.db
+
+# Flutter
+.dart_tool/
+build/
+android/build/
+ios/build/
+*.apk
+*.aab
+*.so
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

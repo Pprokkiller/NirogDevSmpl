@@ -21,4 +21,4 @@ class Config:
     JWT_CSRF_IN_COOKIES = False
     # --- Google AI API Key ---
     # PASTE YOUR API KEY HERE
-    GOOGLE_API_KEY = 'AIzaSyC1712aJPYUE1QtXlk6Kwjk--eo4HKzoJQ'
+    GOOGLE_API_KEY = '**************************************'
